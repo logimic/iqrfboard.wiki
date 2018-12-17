@@ -1,7 +1,7 @@
 # Content
 [Home](https://github.com/logimic/iqrfboard/wiki)
 
-### How to
+### Prepare IQRF network
 
 * [Upgrade OS v TR modulech](https://github.com/logimic/iqrf_sensors/wiki/Upgrade-OS-v-IQRF-TR-modulech)
 * [Upload TR modulu](https://github.com/logimic/iqrf_sensors/wiki/Upload-TR-modules)
