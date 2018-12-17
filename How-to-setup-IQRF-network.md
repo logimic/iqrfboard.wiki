@@ -20,6 +20,3 @@ IDE is a basic programming tool for IQRF devices. Download an installer [https:/
 Downlaod at [IQRF Startup package, OS v4.02D for TR-7xD](https://www.iqrf.org/support/download&kat=34&ids=82)
 
 
-* [Quick Start Guide](https://github.com/logimic/iqrf_sensors/blob/master/docs/files/Quick_Start_Guide_IQRF_170821.pdf)
-  * Na str.12 je návod jak to zprovoznit bez programování
-
