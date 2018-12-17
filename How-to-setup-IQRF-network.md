@@ -4,6 +4,6 @@ Start building your IQRF network with **DS-START-04**
 
 * [Order here](https://iqrf.org/products/ds-start-04)
 * [The Content of the Starter Kit](https://github.com/logimic/iqrfboard/blob/master/files/iqrf/README_150909.pdf)
-* [Quick Start Guide](https://github.com/logimic/iqrfboard/blob/master/files/iqrf/Quick_Start_Guide_IQRF_181018.pdf)
+* [IQRF Quick Start Guide](https://github.com/logimic/iqrfboard/blob/master/files/iqrf/Quick_Start_Guide_IQRF_181018.pdf)
 * [...check for updates ](https://iqrf.org/products/ds-start-04)
 
