@@ -17,11 +17,11 @@ IDE is a basic programming tool for IQRF devices. Download and install [https://
 
 ### Install IQRF Startup Package
 
-Downlaod [IQRF Startup package](https://www.iqrf.org/support/download&kat=34&ids=82) and unpack anywhere to your hard drive.
+Download [IQRF Startup package](https://www.iqrf.org/support/download&kat=34&ids=82) and unpack anywhere to your hard drive.
 
 ### First Start
 
-* Start your IDE, navigate to **IQRF Startup package** e.g. __IQRF_OSXXX_7xD\Examples\DPA\StartUp__ and open **HWP-demo.iqrfprj** 
-* Connect USB cable with programmer and inserted IQRF module
+* Start your IDE, navigate to your installed **IQRF Startup package** e.g. __d:\IQRF_OS403_7xD\Examples\DPA\StartUp\__ and open **HWP-demo.iqrfprj** 
+* Insert any IQRF module to programmer and connect to PC via USB.
 
 
