@@ -17,6 +17,6 @@ IDE is a basic programming tool for IQRF devices. Download and install [https://
 
 ### Install IQRF Startup Package
 
-Downlaod [IQRF Startup package](https://www.iqrf.org/support/download&kat=34&ids=82)
+Downlaod [IQRF Startup package](https://www.iqrf.org/support/download&kat=34&ids=82) and unpack anywhere to your hard drive.
 
 
