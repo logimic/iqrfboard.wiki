@@ -92,4 +92,4 @@ A Node is a module communication within mesh with Concentrator.
 
 ![image](https://user-images.githubusercontent.com/27553492/50106345-e62df200-022f-11e9-9212-d1594fe6a943.png)
 
-
+* **!If your modules are older you might need to repeat the upgrade OS more times**
