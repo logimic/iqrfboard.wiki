@@ -6,6 +6,7 @@
 * [How to setup IQRF network](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network)
   * [Order here](https://iqrf.org/products/ds-start-04)
   * [The content of starter kit](https://github.com/logimic/iqrfboard/blob/master/files/iqrf/README_150909.pdf)
+  * [IQRF Quick Start Guide](https://github.com/logimic/iqrfboard/blob/master/files/iqrf/Quick_Start_Guide_IQRF_181018.pdf)
 
 ### Add IQRFBB-10 to IQRF network
 
