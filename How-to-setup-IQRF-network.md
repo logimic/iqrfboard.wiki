@@ -120,7 +120,7 @@ A Node is a module communication within mesh with Concentrator.
 
 ![image](https://user-images.githubusercontent.com/27553492/50111606-6b6bd380-023d-11e9-9030-746fe0c9a3f9.png)
 
-* Now you can see that the **RED LED** of node 1 is on.
+* Now you can see that the **RED LED** of node 1 is on. In similar way you can turn-off or play with LEDs.
 
 
 
