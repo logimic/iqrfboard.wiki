@@ -1,2 +1,6 @@
 ## Prepare IQRF network
-ssss
+* You might have working IQRF network around you.
+* If not let's get in started with IQRF kit
+
+## Prepare 
+You might have working IQRF network around you.
