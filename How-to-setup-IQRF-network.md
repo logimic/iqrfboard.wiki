@@ -61,4 +61,4 @@ A Concentrator is the node connected with PC or Gateway gathering data from all 
 
 ![image](https://user-images.githubusercontent.com/27553492/50106117-1b861000-022f-11e9-95ed-6d19edda9113.png)
 
-
+* In menu select **Programming/Upload/Upload Selected Items**
