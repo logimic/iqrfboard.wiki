@@ -4,6 +4,7 @@
 ### Prepare IQRF network
 
 * [How to setup IQRF network](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network)
+  * [Order here](https://iqrf.org/products/ds-start-04)
 
 ### Add IQRFBB-10 to IQRF network
 
