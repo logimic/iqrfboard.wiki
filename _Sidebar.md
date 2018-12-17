@@ -13,6 +13,7 @@
   * [Configure Concentrator](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network#configure-concentrator)
   * [Configure Nodes](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network#configure-nodes)
   * [Upgrade OS in TR module](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network#upgrade-os-in-tr-module)
+  * [Run Network](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network#run-network)
 
 ### Add IQRFBB-10 to IQRF network
 
