@@ -5,7 +5,7 @@
 
 * [How to setup IQRF network](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network)
 
-### Connect IQRFBB-10 to IQRF network
+### Add IQRFBB-10 to IQRF network
 
 * [Add Board to IQRF Network](https://github.com/logimic/iqrfboard/wiki/Add-Board-to-IQRF-Network)
 
