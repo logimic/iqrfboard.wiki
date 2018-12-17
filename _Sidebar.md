@@ -10,6 +10,7 @@
   * [Install IDE](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network#install-ide)
   * [Install IQRF Startup Pkg.](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network#install-iqrf-startup-package)
   * [First Start](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network#first-start)
+  * [Configure Concentrator](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network#configure-concentrator)
 
 ### Add IQRFBB-10 to IQRF network
 
