@@ -17,6 +17,6 @@ IDE is a basic programming tool for IQRF devices. Download and install [https://
 
 ### Install IQRF Startup Package
 
-Downlaod at [IQRF Startup package, OS v4.02D for TR-7xD](https://www.iqrf.org/support/download&kat=34&ids=82)
+Downlaod [IQRF Startup package](https://www.iqrf.org/support/download&kat=34&ids=82)
 
 
