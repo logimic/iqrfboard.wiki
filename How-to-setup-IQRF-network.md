@@ -51,6 +51,7 @@ Download [IQRF Startup package](https://www.iqrf.org/support/download&kat=34&ids
 ## Configure Concentrator
 
 A Concentrator is the node connected with PC or Gateway gathering data from all nodes. 
+**! When you insert or remove TR from holder, always press SW2 button (nearer to SIM slot). It breaks power.**
 
 * In left panel check **HWP-Coordinator-...iqrf** file
 
@@ -67,6 +68,7 @@ A Concentrator is the node connected with PC or Gateway gathering data from all 
 ## Configure Nodes
 
 A Node is a module communication within mesh with Concentrator.
+**! When you insert or remove TR from holder, always press SW2 button (nearer to SIM slot). It breaks power.**
 
 
 
