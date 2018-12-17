@@ -1,4 +1,8 @@
-# Quick Start with IQRFBB 10
+# Quick Start with IQRFBB-10
+
+![](files/images/iqrfboardSystem.png)
+
+IQRFBB-10 board is a node of IQRF network.
 
 
 
