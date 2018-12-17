@@ -76,9 +76,9 @@ A Node is a module communication within mesh with Concentrator.
 
 ![image](https://user-images.githubusercontent.com/27553492/50108583-e630f080-0235-11e9-9843-d5ec00d6e3de.png)
 
-** Keep the **DPA-config.xml** settings as previously at concentrator.
+* Keep the **DPA-config.xml** settings as previously at concentrator.
 
-** Upload all your nodes.
+* Upload all your nodes.
 
 ## Upgrade OS in TR module
 
