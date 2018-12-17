@@ -108,6 +108,20 @@ A Node is a module communication within mesh with Concentrator.
 
 ![image](https://user-images.githubusercontent.com/27553492/50111045-1aa7ab00-023c-11e9-9cf2-87ef0281bfc2.png)
 
+* Now you should see two spots indicating successful bonding. Now click **Discovery** and spots are in blue.
+
+![image](https://user-images.githubusercontent.com/27553492/50111460-1e87fd00-023d-11e9-84e3-dad67435fbf2.png)
+
+* Switch in IDE to **Map View** and you should see node structure
+
+![image](https://user-images.githubusercontent.com/27553492/50111497-31023680-023d-11e9-85c5-4a8288baeb72.png)
+
+* Click right mouse button on node 1 and select **LED Red On**
+
+![image](https://user-images.githubusercontent.com/27553492/50111606-6b6bd380-023d-11e9-9030-746fe0c9a3f9.png)
+
+* Now you can see that the **RED LED** of node 1 is on.
+
 
 
 
