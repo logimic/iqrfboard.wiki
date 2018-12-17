@@ -96,7 +96,18 @@ A Node is a module communication within mesh with Concentrator.
 
 ## Run Network
 
-* In menu start **Tools/IQMESH Network Manager**. 
+* Insert coordinator configured TR module to programmer and nodes to other 
+
+* In menu start **Tools/IQMESH Network Manager** and fill out the dialogue as shown (TX power, Auto address, ...).
+
+![image](https://user-images.githubusercontent.com/27553492/50110959-dfa57780-023b-11e9-981a-a1f883e7cac8.png)
+
+* Then pres **Clear All Bonds** for remowe any previous bonded modules. 
+
+* Then pres **Bond Node** and during bonding period press  
+
+![image](https://user-images.githubusercontent.com/27553492/50111045-1aa7ab00-023c-11e9-9cf2-87ef0281bfc2.png)
+
 
 
 
