@@ -32,6 +32,6 @@ Download [IQRF Startup package](https://www.iqrf.org/support/download&kat=34&ids
 ![image](https://user-images.githubusercontent.com/27553492/50104213-c693cb00-0229-11e9-8b1a-eaa285ab2e12.png)
 * It might show dialogue about firmware update, then click **Yes**. 
 ![image](https://user-images.githubusercontent.com/27553492/50104292-e925e400-0229-11e9-944c-48f94d5933d0.png)
-* Click 
+* Click **Upload** button, wait for firmware update, then press **Close**
 ![image](https://user-images.githubusercontent.com/27553492/50104371-20949080-022a-11e9-9835-adef5a4ccb4f.png)
 
