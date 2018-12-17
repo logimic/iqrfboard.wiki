@@ -9,17 +9,17 @@ Start building your IQRF network with **DS-START-04** and instructions in **IQRF
 
 Following steps are taken from **IQRF Quick Start Guide** above.
 
-### Install IDE
+## Install IDE
 
 ![aaa](https://github.com/logimic/iqrf_sensors/blob/master/docs/images/iqrf-ide-4.jpg?raw=true)
 
 IDE is a basic programming tool for IQRF devices. Download and install [https://www.iqrf.org/technology/iqrf-ide/iqrf-ide-gui](https://www.iqrf.org/technology/iqrf-ide/iqrf-ide-gui)
 
-### Install IQRF Startup Package
+## Install IQRF Startup Package
 
 Download [IQRF Startup package](https://www.iqrf.org/support/download&kat=34&ids=82) and unpack anywhere to your hard drive.
 
-### First Start
+## First Start
 
 * Start your IDE, navigate to your installed **IQRF Startup package** e.g. _d:\IQRF_OS403_7xD\Examples\DPA\StartUp_ and open **HWP-demo.iqrfprj** 
 
@@ -47,7 +47,7 @@ Download [IQRF Startup package](https://www.iqrf.org/support/download&kat=34&ids
 
 ![image](https://user-images.githubusercontent.com/27553492/50104371-20949080-022a-11e9-9835-adef5a4ccb4f.png)
 
-### Configure Concentrator
+## Configure Concentrator
 
 A Concentrator is the node connected with PC or Gateway gathering data from all nodes. 
 
@@ -61,9 +61,15 @@ A Concentrator is the node connected with PC or Gateway gathering data from all 
 
 ![image](https://user-images.githubusercontent.com/27553492/50106117-1b861000-022f-11e9-95ed-6d19edda9113.png)
 
-* In menu select **Programming/Upload/Upload Selected Items**
+* In menu select **Programming/Upload/Upload Selected Items**. If the system complains that uploading version is not for the connected TR module, please upgrade OS in module. See **Upgrade OS in TR module** section.
 
-### Upgrade OS in TR module
+## Configure Nodes
+
+A Node is a module communication within mesh with Concentrator.
+
+
+
+## Upgrade OS in TR module
 
 * In menu select **Tools/Change IQRF OS Wizard** and follow wizard.
 
