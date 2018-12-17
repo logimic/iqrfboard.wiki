@@ -7,7 +7,7 @@
 * [Upload TR modulu](https://github.com/logimic/iqrf_sensors/wiki/Upload-TR-modules)
 * [Customer DPA Handler](https://github.com/logimic/iqrf_sensors/wiki/Customer-DPA-Handler)
 
-### Tools & Setup
+### Connect IQRFBB-10 to IQRF network
 
 * [IQRF IDE & Quick start](https://github.com/logimic/iqrf_sensors/wiki/IQRF-IDE-&-Quick-start)
 * [...vice na IQRF download](https://www.iqrf.org/support/download)
