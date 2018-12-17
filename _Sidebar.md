@@ -7,7 +7,7 @@
 
 ### Connect IQRFBB-10 to IQRF network
 
-* [Connect Board to IQRF Network](https://github.com/logimic/iqrfboard/wiki/Connect-Board-to-IQRF-Network)
+* [Add Board to IQRF Network](https://github.com/logimic/iqrfboard/wiki/Add-Board-to-IQRF-Network)
 
 ### Documents
 * [IQRF Quick start guide](https://github.com/logimic/iqrf_sensors/blob/master/docs/files/Quick_Start_Guide_IQRF_170821.pdf)
