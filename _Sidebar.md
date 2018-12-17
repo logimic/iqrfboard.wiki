@@ -3,9 +3,7 @@
 
 ### Prepare IQRF network
 
-* [Upgrade OS v TR modulech](https://github.com/logimic/iqrf_sensors/wiki/Upgrade-OS-v-IQRF-TR-modulech)
-* [Upload TR modulu](https://github.com/logimic/iqrf_sensors/wiki/Upload-TR-modules)
-* [Customer DPA Handler](https://github.com/logimic/iqrf_sensors/wiki/Customer-DPA-Handler)
+* [How to setup IQRF network](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network)
 
 ### Connect IQRFBB-10 to IQRF network
 
