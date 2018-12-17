@@ -1,6 +1,6 @@
 # Quick Start with IQRFBB-10
 
-![](files/images/iqrfboardSystem.png)
+![](https://github.com/logimic/iqrfboard/blob/master/files/images/iqrfboardSystem.png)
 
 IQRFBB-10 board is a node of IQRF network.
 
