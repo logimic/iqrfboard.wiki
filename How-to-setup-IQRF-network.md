@@ -43,7 +43,11 @@ Download [IQRF Startup package](https://www.iqrf.org/support/download&kat=34&ids
 
 ![image](https://user-images.githubusercontent.com/27553492/50104292-e925e400-0229-11e9-944c-48f94d5933d0.png)
 
-* Click **Upload** button, wait for firmware update, then press **Close**
+* Click **Upload** button, wait for firmware update, then press **Close**.
 
 ![image](https://user-images.githubusercontent.com/27553492/50104371-20949080-022a-11e9-9835-adef5a4ccb4f.png)
+
+### Prepare Concentrator
+
+A Concentrator is the node connected with PC or Gateway gathering data from all nodes. 
 
