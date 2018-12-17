@@ -13,7 +13,7 @@ Following steps are taken from **IQRF Quick Start Guide** above.
 
 ![aaa](https://github.com/logimic/iqrf_sensors/blob/master/docs/images/iqrf-ide-4.jpg?raw=true)
 
-IDE is a basic programming tool for IQRF devices. Download an installer [https://www.iqrf.org/technology/iqrf-ide/iqrf-ide-gui](https://www.iqrf.org/technology/iqrf-ide/iqrf-ide-gui)
+IDE is a basic programming tool for IQRF devices. Download and install [https://www.iqrf.org/technology/iqrf-ide/iqrf-ide-gui](https://www.iqrf.org/technology/iqrf-ide/iqrf-ide-gui)
 
 ### Install IQRF Startup Package
 
