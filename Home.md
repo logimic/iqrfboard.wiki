@@ -1,1 +1,2 @@
-Welcome to the iqrfboard wiki!
+## Prepare IQRF network
+ssss
