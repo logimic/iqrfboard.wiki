@@ -4,8 +4,8 @@
 
 IQRFBB-10 board is a node of IQRF network. In this tutorial we will demonstrate how to connect board into IQRF network and how to make any sensor or actuator from it.
 
-## A. Prepare IQRF network
-You might have working IQRF network around you, then please continue with B. If not, let's get in started with [How to setup IQRF network](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network).
+## Prepare IQRF network
+You might have working IQRF network around you, then please skip into next chapter. If not, let's get in started with [How to setup IQRF network](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network).
 
-## B. Connect IQRFBB-10 to IQRF network
+## Connect IQRFBB-10 to IQRF network
 This tutorial shows how to connect the board into working 
