@@ -1,4 +1,4 @@
-Start building your IQRF network with **DS-START-04** and instructions in **[IQRF Quick Start Guide]**(https://github.com/logimic/iqrfboard/blob/master/files/iqrf/Quick_Start_Guide_IQRF_181018.pdf)
+Start building your IQRF network with **DS-START-04** and instructions in **[IQRF Quick Start Guide](https://github.com/logimic/iqrfboard/blob/master/files/iqrf/Quick_Start_Guide_IQRF_181018.pdf)**
 
 ![](https://iqrf.org/images/ds-start-04-case.jpg)
 
