@@ -2,9 +2,7 @@
 
 ![](https://github.com/logimic/iqrfboard/blob/master/files/images/iqrfboardSystem.png)
 
-IQRFBB-10 board is a node of IQRF network.
-
-
+IQRFBB-10 board is a node of IQRF network. In this tutorial we will demonstrate how to connect board into IQRF network and how to make any sensor or actuator from it.
 
 ## Prepare IQRF network
 * You might have working IQRF network around you.
