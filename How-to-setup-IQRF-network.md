@@ -1,4 +1,4 @@
-Start building your IQRF network with **DS-START-04** and instructions in **IQRF Quick Start Guide**
+Start building your IQRF network with **DS-START-04** development kit.
 
 ![](https://iqrf.org/images/ds-start-04-case.jpg)
 
