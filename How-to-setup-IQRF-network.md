@@ -21,7 +21,7 @@ Download [IQRF Startup package](https://www.iqrf.org/support/download&kat=34&ids
 
 ### First Start
 
-* Start your IDE, navigate to your installed **IQRF Startup package** e.g. __d:\IQRF_OS403_7xD\Examples\DPA\StartUp__ and open **HWP-demo.iqrfprj** 
+* Start your IDE, navigate to your installed **IQRF Startup package** e.g. _d:\IQRF_OS403_7xD\Examples\DPA\StartUp_ and open **HWP-demo.iqrfprj** 
 * Insert any IQRF module to programmer and connect to PC via USB.
 ![image](https://user-images.githubusercontent.com/27553492/50103857-e4acfb80-0228-11e9-88f1-a1ad28f00ad7.png)
 
