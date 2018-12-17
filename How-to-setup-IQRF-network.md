@@ -51,3 +51,14 @@ Download [IQRF Startup package](https://www.iqrf.org/support/download&kat=34&ids
 
 A Concentrator is the node connected with PC or Gateway gathering data from all nodes. 
 
+* In left panel check **HWP-Coordinator-...iqrf** file
+
+![image](https://user-images.githubusercontent.com/27553492/50106144-38bade80-022f-11e9-84f2-e2ac42f16666.png)
+
+* Double click on **DPA-config.xml** in left panel. Set items in dialogue as picture shows.
+
+![image](https://user-images.githubusercontent.com/27553492/50106039-d661de00-022e-11e9-8fc5-74a5a7c65aad.png)
+
+![image](https://user-images.githubusercontent.com/27553492/50106117-1b861000-022f-11e9-95ed-6d19edda9113.png)
+
+
