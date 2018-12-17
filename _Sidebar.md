@@ -1,5 +1,5 @@
 # Content
-[Home](https://github.com/logimic/iqrf_sensors/wiki)
+[Home](https://github.com/logimic/iqrfboard/wiki)
 
 ### How to
 
