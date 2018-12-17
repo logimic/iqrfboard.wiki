@@ -62,3 +62,17 @@ A Concentrator is the node connected with PC or Gateway gathering data from all 
 ![image](https://user-images.githubusercontent.com/27553492/50106117-1b861000-022f-11e9-95ed-6d19edda9113.png)
 
 * In menu select **Programming/Upload/Upload Selected Items**
+
+### Upgrade OS in TR module
+
+* In menu select **Tools/Change IQRF OS Wizard** and follow wizard.
+
+* Use **SPI** as upload method.
+
+![image](https://user-images.githubusercontent.com/27553492/50106475-3311c880-0230-11e9-80ea-061aae079706.png)
+
+* Then select version to be uploaded
+
+![image](https://user-images.githubusercontent.com/27553492/50106345-e62df200-022f-11e9-9212-d1594fe6a943.png)
+
+
