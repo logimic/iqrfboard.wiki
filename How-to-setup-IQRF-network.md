@@ -24,4 +24,5 @@ Download [IQRF Startup package](https://www.iqrf.org/support/download&kat=34&ids
 * Start your IDE, navigate to your installed **IQRF Startup package** e.g. _d:\IQRF_OS403_7xD\Examples\DPA\StartUp\_ and open **HWP-demo.iqrfprj** 
 * Insert any IQRF module to programmer and connect to PC via USB.
 ![image](https://user-images.githubusercontent.com/27553492/50103857-e4acfb80-0228-11e9-88f1-a1ad28f00ad7.png)
-
+* In IDE you will probably see **USB device not connected** in bottom panel.
+![image](https://user-images.githubusercontent.com/27553492/50103939-1c1ba800-0229-11e9-94af-0bcc89113d04.png)
