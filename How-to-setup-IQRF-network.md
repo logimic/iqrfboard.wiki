@@ -10,12 +10,12 @@ Start building your IQRF network with **DS-START-04** and instructions in **IQRF
 Following steps are taken from **IQRF Quick Start Guide** above.
 
 ### Install IDE
-IDE is a basic programming tool for IQRF devices.
+IDE is a basic programming tool for IQRF devices. Download an installer [https://www.iqrf.org/technology/iqrf-ide/iqrf-ide-gui](https://www.iqrf.org/technology/iqrf-ide/iqrf-ide-gui)
 
 ![aaa](https://github.com/logimic/iqrf_sensors/blob/master/docs/images/iqrf-ide-4.jpg?raw=true)
 
-* Stažení a instalace [https://www.iqrf.org/technology/iqrf-ide/iqrf-ide-gui](https://www.iqrf.org/technology/iqrf-ide/iqrf-ide-gui)
-* Použít nejnovější verzi **v4.46**
+
+
 * **IQRF startup package** není součástí a je třeba je stáhnout [IQRF Startup package, OS v4.02D for TR-7xD](https://www.iqrf.org/support/download&kat=34&ids=82)
 * [Quick Start Guide](https://github.com/logimic/iqrf_sensors/blob/master/docs/files/Quick_Start_Guide_IQRF_170821.pdf)
   * Na str.12 je návod jak to zprovoznit bez programování
