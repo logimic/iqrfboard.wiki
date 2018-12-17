@@ -7,7 +7,7 @@ Start building your IQRF network with **DS-START-04** and instructions in **IQRF
 * [IQRF Quick Start Guide](https://github.com/logimic/iqrfboard/blob/master/files/iqrf/Quick_Start_Guide_IQRF_181018.pdf)
 * [...check for updates ](https://iqrf.org/products/ds-start-04)
 
-### Setup IDE
+### Install IDE
 ![aaa](https://github.com/logimic/iqrf_sensors/blob/master/docs/images/iqrf-ide-4.jpg?raw=true)
 
 * Stažení a instalace [https://www.iqrf.org/technology/iqrf-ide/iqrf-ide-gui](https://www.iqrf.org/technology/iqrf-ide/iqrf-ide-gui)
