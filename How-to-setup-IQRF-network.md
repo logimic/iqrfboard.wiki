@@ -26,3 +26,12 @@ Download [IQRF Startup package](https://www.iqrf.org/support/download&kat=34&ids
 ![image](https://user-images.githubusercontent.com/27553492/50103857-e4acfb80-0228-11e9-88f1-a1ad28f00ad7.png)
 * In IDE you will probably see **USB device not connected** in bottom panel.
 ![image](https://user-images.githubusercontent.com/27553492/50103939-1c1ba800-0229-11e9-94af-0bcc89113d04.png)
+* Go to menu **Tools/USB Classes/Swith to Custom Device mode** and select listed COM (USB) port. If you do not see any port please follow troubleshooting on IQRF support. You need driver update. Successful selection will show dialogue like this.
+![image](https://user-images.githubusercontent.com/27553492/50104128-951aff80-0229-11e9-847e-c5b43c73facd.png) 
+* Click **Switch** and the bottom panel will show **Module ready - communication mode**
+![image](https://user-images.githubusercontent.com/27553492/50104213-c693cb00-0229-11e9-8b1a-eaa285ab2e12.png)
+* It might show dialogue about firmware update, then click **Yes**. 
+![image](https://user-images.githubusercontent.com/27553492/50104292-e925e400-0229-11e9-944c-48f94d5933d0.png)
+* Click 
+![image](https://user-images.githubusercontent.com/27553492/50104371-20949080-022a-11e9-9835-adef5a4ccb4f.png)
+
