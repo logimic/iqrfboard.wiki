@@ -70,6 +70,12 @@ A Concentrator is the node connected with PC or Gateway gathering data from all 
 A Node is a module communication within mesh with Concentrator.
 **! When you insert or remove TR from holder, always press SW2 button (nearer to SIM slot). It breaks power.**
 
+* Insert TR module to be node into programmer
+
+* In left panel of IDE check **HWP-Node-STD-...**
+
+![image](https://user-images.githubusercontent.com/27553492/50108583-e630f080-0235-11e9-9843-d5ec00d6e3de.png)
+
 
 
 ## Upgrade OS in TR module
