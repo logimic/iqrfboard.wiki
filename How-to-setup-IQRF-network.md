@@ -55,7 +55,7 @@ A Concentrator is the node connected with PC or Gateway gathering data from all 
 
 ![image](https://user-images.githubusercontent.com/27553492/50106144-38bade80-022f-11e9-84f2-e2ac42f16666.png)
 
-* Double click on **DPA-config.xml** in left panel. Set items in dialogue as picture shows.
+* Double click on **DPA-config.xml** in left panel. Set items in dialogue as picture shows and click **Upload** button.
 
 ![image](https://user-images.githubusercontent.com/27553492/50106039-d661de00-022e-11e9-8fc5-74a5a7c65aad.png)
 
