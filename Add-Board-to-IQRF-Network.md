@@ -10,14 +10,16 @@
 
 <img src="https://github.com/logimic/iqrfboard/blob/master/files/images/assemble2.png"  width="230" align="right">
 
+<br>
+<br>
+<br>
+<br>
+<br>
+
 * JP1: OFF
 * JP6: OFF
 * Insert IQRF TR into board
-<br>
-<br>
-<br>
-<br>
-<br>
+
 
 ## Connect with Programmer
 
