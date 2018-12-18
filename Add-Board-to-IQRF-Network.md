@@ -30,8 +30,6 @@
 <br>
 <br>
 <br>
-<br>
-<br>
 
 * JP1: OFF
 * JP6: OFF
