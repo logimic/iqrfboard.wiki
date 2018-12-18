@@ -37,4 +37,4 @@
 
 ## Connect Programmer
 
-s
+![](https://github.com/logimic/iqrfboard/blob/master/files/images/connectProgrammer.png)
