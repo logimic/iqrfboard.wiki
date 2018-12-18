@@ -74,4 +74,11 @@ Bonding IQRF nodes is generally [described here...](https://github.com/logimic/i
 
 ![image](https://user-images.githubusercontent.com/27553492/50111460-1e87fd00-023d-11e9-84e3-dad67435fbf2.png)
 
-7. Switch in IDE to **Map View** and you should see node structure
+7. Switch in IDE to **Map View** and you should see node structure something like in the picture.
+
+![image](https://user-images.githubusercontent.com/27553492/50150685-ff31b400-02be-11e9-87ce-2cb083b50bf1.png)
+
+8. Try to turn on **LD3 (RED diod)** on IQRFBB-10 board. Click rifgt mouse button on spot indication board (it depends on the bonding order) and select **LED Red On**. Then the **LD3 = ON**.
+
+![image](https://user-images.githubusercontent.com/27553492/50150771-3a33e780-02bf-11e9-89e6-dce0b8d8afeb.png)
+
