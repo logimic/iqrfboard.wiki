@@ -9,7 +9,10 @@
 * JP1: OFF
 * JP6: OFF
 * Insert IQRF TR into board
-
+<br>
+<br>
+<br>
+<br>
 <img src="https://github.com/logimic/iqrfboard/blob/master/files/images/assemble1.png"  height="200" align="left">
 <img src="https://github.com/logimic/iqrfboard/blob/master/files/images/assemble2.png"  height="200" align="left">
 
