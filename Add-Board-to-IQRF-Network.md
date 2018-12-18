@@ -62,5 +62,15 @@ Bonding IQRF nodes is generally [described here...](https://github.com/logimic/i
 1. Turn on battery power JP6 = ON. Diod indicating power on is LD4 = ON.
 2. Turn TR module power JP1 = ON.
 3. Open IDE, then menu start Tools/IQMESH Network Manager and fill out the dialogue as shown (TX power, Auto address, ...).
-![](https://user-images.githubusercontent.com/27553492/50110959-dfa57780-023b-11e9-981a-a1f883e7cac8.png)
+![image](https://user-images.githubusercontent.com/27553492/50110959-dfa57780-023b-11e9-981a-a1f883e7cac8.png)
+
+* Then pres **Clear All Bonds** for remove any previous bonded modules. Red diods of modules are blinking.
+
+* Then pres **Bond Node** and during bonding period press and hold SW1 button at one node until green red turns on. Repeat for each node. 
+
+![image](https://user-images.githubusercontent.com/27553492/50111045-1aa7ab00-023c-11e9-9cf2-87ef0281bfc2.png)
+
+* Now you should see two spots indicating successful bonding. Now click **Discovery** and spots are in blue.
+
+![image](https://user-images.githubusercontent.com/27553492/50111460-1e87fd00-023d-11e9-84e3-dad67435fbf2.png)
 
