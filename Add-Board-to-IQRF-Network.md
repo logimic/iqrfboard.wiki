@@ -57,4 +57,10 @@ We will setup IQRF transciever TR-76D of IQRFBB-10 as a node of IQRF network.
 
 ## Bond IQRFBB-10 Transciever
 
-1. Bonding nodes is described her...
+Bonding IQRF nodes is generally [described here...](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network#run-network), bonding IQRFBB-10 board goes this way:
+
+1. Turn on battery power JP6 = ON. Diod indicating power on is LD4 = ON.
+2. Turn TR module power JP1 = ON.
+3. Open IDE, then menu start Tools/IQMESH Network Manager and fill out the dialogue as shown (TX power, Auto address, ...).
+![](https://user-images.githubusercontent.com/27553492/50110959-dfa57780-023b-11e9-981a-a1f883e7cac8.png)
+
