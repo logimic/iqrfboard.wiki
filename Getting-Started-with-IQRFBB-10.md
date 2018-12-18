@@ -1,6 +1,6 @@
 ![](https://github.com/logimic/iqrfboard/blob/master/files/images/iqrfboardSystem.png)
 
-IQRFBB-10 is a node of IQRF network. If you do not have working IQRF network around you please configure one as a first.
+IQRFBB-10 is a node of IQRF network. If you do not have working IQRF network around you, please configure one as a first with the tutorial [How to setup IWRF network](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network)
 
 * [IQRFBB-10 Data Sheet](https://github.com/logimic/iqrfboard/blob/master/files/datasheet/IQRFBB10-Datasheet.pdf)
 * [IQRFBB-10 Board Schema](https://github.com/logimic/iqrfboard/blob/master/files/datasheet/IQRFBB10-Connectors.pdf)
