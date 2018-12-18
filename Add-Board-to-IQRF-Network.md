@@ -64,13 +64,14 @@ Bonding IQRF nodes is generally [described here...](https://github.com/logimic/i
 3. Open IDE, then menu start Tools/IQMESH Network Manager and fill out the dialogue as shown (TX power, Auto address, ...).
 ![image](https://user-images.githubusercontent.com/27553492/50110959-dfa57780-023b-11e9-981a-a1f883e7cac8.png)
 
-* Then pres **Clear All Bonds** for remove any previous bonded modules. Red diods of modules are blinking, at IQRFBB-10 it is diod **LD3**.
+4. Then pres **Clear All Bonds** for remove any previous bonded modules. Red diods of modules are blinking, at IQRFBB-10 it is diod **LD3**.
 
-* Then pres **Bond Node** and during bonding period press and hold SW1 button at one node until green diod turns on. Repeat for each node. At IQRFBB-10 the SW1 is an external contact **EQ12, GND**, red diod is **LD3** and green diods is **LD2**.
+5. Then pres **Bond Node** and during bonding period press and hold SW1 button at one node until green diod turns on. Repeat for each node. At IQRFBB-10 the SW1 is an external contact **EQ12, GND**, red diod is **LD3** and green diods is **LD2**.
 
 ![image](https://user-images.githubusercontent.com/27553492/50111045-1aa7ab00-023c-11e9-9cf2-87ef0281bfc2.png)
 
-* Now you should see yellow spots indicating successful bonding. Now click **Discovery** and spots are in blue.
+6. Now you should see yellow spots indicating successful bonding. Now click **Discovery** and spots are in blue.
 
 ![image](https://user-images.githubusercontent.com/27553492/50111460-1e87fd00-023d-11e9-84e3-dad67435fbf2.png)
 
+7. Switch in IDE to **Map View** and you should see node structure
