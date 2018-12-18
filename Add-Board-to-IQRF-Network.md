@@ -51,7 +51,10 @@ We will setup IQRF transciever TR-76D of IQRFBB-10 as a node of IQRF network.
 1. Make sure you made a proper wiring and both USB power sources (programmer + board) are on.
 2. Now you can upload node configuration as described in [preparation of your IQRF network chapter](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network#configure-nodes). **Do not put any IQRF module into CK-USB-04A programmer SIM!**
 3. Uploading data into transciever is sihnalized by LD3 diod on IQRFBB-10 board. 
-4. Unplug micro USB of programmer and then CK-USB-04A from IQRFBB-10.
+4. Unplug micro USB of CK-USB-04A programmer
+5. Unplug micro USB of IQRFBB-10 board.
+6. Unplug CK-USB-04A from IQRFBB-10.
 
 ## Bond IQRFBB-10 Transciever
 
+1. Bonding nodes is described her...
