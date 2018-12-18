@@ -1,7 +1,7 @@
 # Content
 [Home](https://github.com/logimic/iqrfboard/wiki)
 
-### Getting Started with IQRF-BB10
+### IQRF-BB10 Dev. Board
 
 * [Getting Started with IQRF-BB10](https://github.com/logimic/iqrfboard/wiki/Getting-Started-with-IQRFBB-10)
   * [Assemble Board](https://github.com/logimic/iqrfboard/wiki/Add-Board-to-IQRF-Network#assemble-board)
