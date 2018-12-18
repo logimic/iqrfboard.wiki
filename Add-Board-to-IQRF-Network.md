@@ -38,3 +38,6 @@
 ## Connect Programmer
 
 ![](https://github.com/logimic/iqrfboard/blob/master/files/images/connectProgrammer.png)
+
+* Unplug USB cable from 
+* Make wiring
