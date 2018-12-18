@@ -1,4 +1,4 @@
-# Quick Start with IQRFBB-10
+# Getting Started with IQRFBB-10
 
 ![](https://github.com/logimic/iqrfboard/blob/master/files/images/iqrfboardSystem.png)
 
