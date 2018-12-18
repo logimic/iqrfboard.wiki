@@ -46,5 +46,8 @@
 
 ## Program Board
 
-We will setup IQRF transciever of IQRFBB-10 as a node of IQRF network.
+We will setup IQRF transciever TR-76D of IQRFBB-10 as a node of IQRF network.
+
+* Make sure you made a proper wiring and both USB power sources (programmer + board) are on.
+* Open IDE and 
 
