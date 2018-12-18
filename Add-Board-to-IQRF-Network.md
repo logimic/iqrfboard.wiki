@@ -41,3 +41,5 @@
 
 * Unplug USB cable from CK-USB-04A
 * Make wiring
+* Plug micro-USB to board to power-on. Indication LD1=ON (charging battery), LD4=ON
+
