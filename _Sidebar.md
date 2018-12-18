@@ -17,9 +17,9 @@
 ---
   * [CK-USB-04A User's Guide](https://github.com/logimic/iqrfboard/blob/master/files/iqrf/User_Guide_CK-USB-04A_171109.pdf)
 
-### Add IQRFBB-10 to IQRF network
+### Getting Started with IQRF-BB10
 
-* [Add Board to IQRF Network](https://github.com/logimic/iqrfboard/wiki/Add-Board-to-IQRF-Network)
+* [Getting Started with IQRF-BB10](https://github.com/logimic/iqrfboard/wiki/Getting-Started-with-IQRFBB-10)
   * [Assemble Board](https://github.com/logimic/iqrfboard/wiki/Add-Board-to-IQRF-Network#assemble-board)
   * [Connect Programmer](https://github.com/logimic/iqrfboard/wiki/Add-Board-to-IQRF-Network#connect-programmer)
   * [Program IQRFBB-10 Transciever](https://github.com/logimic/iqrfboard/wiki/Add-Board-to-IQRF-Network#program-iqrfbb-10-transciever) 
