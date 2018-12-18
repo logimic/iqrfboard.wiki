@@ -10,7 +10,7 @@
 
 <br><br>
 
-<img src="https://github.com/logimic/iqrfboard/blob/master/files/images/assemble2.png"  width="250" align="right">
+<img src="https://github.com/logimic/iqrfboard/blob/master/files/images/assemble2.png"  width="250" align="left">
 
 <br>
 <br>
