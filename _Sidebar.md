@@ -30,5 +30,4 @@
   * [Order here](https://iqrf.org/products/ds-start-04)
   * [The content of starter kit](https://github.com/logimic/iqrfboard/blob/master/files/iqrf/README_150909.pdf)
   * [IQRF Quick Start Guide](https://github.com/logimic/iqrfboard/blob/master/files/iqrf/Quick_Start_Guide_IQRF_181018.pdf)
----
   * [CK-USB-04A User's Guide](https://github.com/logimic/iqrfboard/blob/master/files/iqrf/User_Guide_CK-USB-04A_171109.pdf)
