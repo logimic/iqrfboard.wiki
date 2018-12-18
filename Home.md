@@ -7,5 +7,5 @@ IQRFBB-10 board is a node of IQRF network. In this tutorial we will demonstrate 
 ## Prepare IQRF network
 You might have working IQRF network around you, then please skip into next chapter. If not, let's get in started with [How to setup IQRF network](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network).
 
-## Add IQRFBB-10 to IQRF network
+## Getting Started with IQRF-BB10
 This tutorial shows how to connect [IQRFBB-10 into IQRF network](https://github.com/logimic/iqrfboard/wiki/Add-Board-to-IQRF-Network).
