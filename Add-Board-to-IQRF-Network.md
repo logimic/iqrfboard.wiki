@@ -8,8 +8,6 @@
 
 <img src="https://github.com/logimic/iqrfboard/blob/master/files/images/assemble1.png"  width="340" align="left">
 
-<br><br>
-
 <img src="https://github.com/logimic/iqrfboard/blob/master/files/images/assemble2.png"  width="340" align="left">
 
 <br>
