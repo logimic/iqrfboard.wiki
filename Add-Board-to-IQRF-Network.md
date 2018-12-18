@@ -35,7 +35,6 @@
 * JP6: OFF
 * Insert IQRF TR into board
 
-
-## Connect with Programmer
+## Connect Programmer
 
 s
