@@ -13,8 +13,8 @@
 <br>
 <br>
 <br>
-<img src="https://github.com/logimic/iqrfboard/blob/master/files/images/assemble1.png"  height="200" align="left">
-<img src="https://github.com/logimic/iqrfboard/blob/master/files/images/assemble2.png"  height="200" align="left">
+<img src="https://github.com/logimic/iqrfboard/blob/master/files/images/assemble1.png"  height="280" align="left">
+<img src="https://github.com/logimic/iqrfboard/blob/master/files/images/assemble2.png"  height="280" align="left">
 
 ## Connect with Programmer
 
