@@ -6,9 +6,9 @@
 
 <img src="https://github.com/logimic/iqrfboard/blob/master/files/datasheet/layout.png"  width="370" align="right">
 
-<img src="https://github.com/logimic/iqrfboard/blob/master/files/images/assemble1.png"  width="340" align="left">
+<img src="https://github.com/logimic/iqrfboard/blob/master/files/images/assemble1.png"  width="320" align="left">
 
-<img src="https://github.com/logimic/iqrfboard/blob/master/files/images/assemble2.png"  width="340" align="left">
+<img src="https://github.com/logimic/iqrfboard/blob/master/files/images/assemble2.png"  width="320" align="left">
 
 <br>
 <br>
