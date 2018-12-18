@@ -5,7 +5,6 @@
 ## Assemble Board
 
 <img src="https://github.com/logimic/iqrfboard/blob/master/files/datasheet/layout.png"  height="600" align="right">
-<br>
 
 * JP1: OFF
 * JP6: OFF
