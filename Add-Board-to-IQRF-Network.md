@@ -4,7 +4,7 @@
 
 ## Assemble Board
 
-<img src="https://github.com/logimic/iqrfboard/blob/master/files/datasheet/layout.png"  height="600" align="right">
+<img src="https://github.com/logimic/iqrfboard/blob/master/files/datasheet/layout.png"  width="230" align="right">
 
 <img src="https://github.com/logimic/iqrfboard/blob/master/files/images/assemble1.png"  width="230" align="left"><br>
 
@@ -17,7 +17,6 @@
 <br>
 <br>
 <br>
-
 <br>
 
 ## Connect with Programmer
