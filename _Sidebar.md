@@ -19,12 +19,13 @@
 
 * [Add Board to IQRF Network](https://github.com/logimic/iqrfboard/wiki/Add-Board-to-IQRF-Network)
   * [Assemble Board](https://github.com/logimic/iqrfboard/wiki/Add-Board-to-IQRF-Network#assemble-board)
-  * [Data Sheet](https://github.com/logimic/iqrfboard/blob/master/files/datasheet/IQRFBB10-Datasheet.pdf)
-  * [Board Schema](https://github.com/logimic/iqrfboard/blob/master/files/datasheet/IQRFBB10-Connectors.pdf)
-  * [Hardware Drawing](https://github.com/logimic/iqrfboard/blob/master/files/datasheet/IQRFBB10_doc_sch.pdf)
+
 
 
 ### Documents
+* [Data Sheet](https://github.com/logimic/iqrfboard/blob/master/files/datasheet/IQRFBB10-Datasheet.pdf)
+* [Board Schema](https://github.com/logimic/iqrfboard/blob/master/files/datasheet/IQRFBB10-Connectors.pdf)
+* [Hardware Drawing](https://github.com/logimic/iqrfboard/blob/master/files/datasheet/IQRFBB10_doc_sch.pdf)
 * [IQRF Quick start guide](https://github.com/logimic/iqrf_sensors/blob/master/docs/files/Quick_Start_Guide_IQRF_170821.pdf)
 * [DPA framework online](https://www.iqrf.org/DpaTechGuide/)
 * [TR-56D Data Sheet](https://github.com/logimic/iqrf_sensors/blob/master/docs/files/TR-56D_datasheet.pdf)
