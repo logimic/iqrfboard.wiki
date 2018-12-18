@@ -9,3 +9,6 @@ You might have working IQRF network around you, then please skip into next chapt
 
 ## Getting Started with IQRF-BB10
 This tutorial shows how to connect [IQRFBB-10 into IQRF network](https://github.com/logimic/iqrfboard/wiki/Add-Board-to-IQRF-Network).
+
+## Examples
+Many examples how to make a wireless sensors or actuators from this devices [can be found here..](https://github.com/logimic/iqrfboard/tree/master/examples)
