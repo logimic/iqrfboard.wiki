@@ -22,7 +22,7 @@
 ---
 * [IQRFBB-10 Data Sheet](https://github.com/logimic/iqrfboard/blob/master/files/datasheet/IQRFBB10-Datasheet.pdf)
 * [IQRFBB-10 Board Schema](https://github.com/logimic/iqrfboard/blob/master/files/datasheet/IQRFBB10-Connectors.pdf)
-* [IQRFBB-10 Hardware Drawing](https://github.com/logimic/iqrfboard/blob/master/files/datasheet/IQRFBB10_doc_sch.pdf)
+* [IQRFBB-10 HW Drawing](https://github.com/logimic/iqrfboard/blob/master/files/datasheet/IQRFBB10_doc_sch.pdf)
 
 
 ### Documents
