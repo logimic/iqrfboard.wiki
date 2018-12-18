@@ -5,8 +5,8 @@
 ## Assemble Board
 
 <img src="https://github.com/logimic/iqrfboard/blob/master/files/datasheet/layout.png"  height="600" align="right">
-<img src="https://github.com/logimic/iqrfboard/blob/master/files/images/assemble1.png"  width="240" align="left">
-<img src="https://github.com/logimic/iqrfboard/blob/master/files/images/assemble2.png"  height="250" align="right">
+<img src="https://github.com/logimic/iqrfboard/blob/master/files/images/assemble1.png"  width="230" align="left">
+<img src="https://github.com/logimic/iqrfboard/blob/master/files/images/assemble2.png"  height="230" align="left">
 
 * JP1: OFF
 * JP6: OFF
