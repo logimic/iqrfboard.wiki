@@ -1,6 +1,6 @@
 ## Assemble Board
 
-<img src="https://github.com/logimic/iqrfboard/blob/master/files/datasheet/layout.png"  height="400" align="right">
+<img src="https://github.com/logimic/iqrfboard/blob/master/files/datasheet/layout.png"  height="600" align="right">
 <br>
 asfsdf
 sdfsd
