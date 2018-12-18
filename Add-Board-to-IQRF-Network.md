@@ -39,16 +39,19 @@
 
 ![](https://github.com/logimic/iqrfboard/blob/master/files/images/connectProgrammer.png)
 
-* Unplug USB cable from CK-USB-04A
-* Make wiring
-* Plug micro-USB to IQRFBB-10 to power-on. Indication LD1=ON (charging battery), LD4=ON
-* Plug micro-USB to CK-USB-04A
+1. Unplug USB cable from CK-USB-04A
+2. Make wiring
+3. Plug micro-USB to IQRFBB-10 to power-on. Indication LD1=ON (charging battery), LD4=ON
+4. Plug micro-USB to CK-USB-04A
 
-## Program Board
+## Program IQRFBB-10 Transciever
 
 We will setup IQRF transciever TR-76D of IQRFBB-10 as a node of IQRF network.
 
-* Make sure you made a proper wiring and both USB power sources (programmer + board) are on.
-* Now you can upload node configuration as described in [preparation of your IQRF network chapter](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network#configure-nodes). **Do not put any IQRF module into CK-USB-04A programmer SIM!**
-* Uploading data into transciever is sihnalized by LD3 diod on IQRFBB-10 board. 
+1. Make sure you made a proper wiring and both USB power sources (programmer + board) are on.
+2. Now you can upload node configuration as described in [preparation of your IQRF network chapter](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network#configure-nodes). **Do not put any IQRF module into CK-USB-04A programmer SIM!**
+3. Uploading data into transciever is sihnalized by LD3 diod on IQRFBB-10 board. 
+4. Unplug micro USB of programmer and then CK-USB-04A from IQRFBB-10.
+
+## Bond IQRFBB-10 Transciever
 
