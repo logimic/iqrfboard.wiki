@@ -20,6 +20,7 @@
 <br>
 <br>
 <br>
+
 * JP1: OFF
 * JP6: OFF
 * Insert IQRF TR into board
