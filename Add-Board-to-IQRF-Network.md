@@ -4,11 +4,11 @@
 
 ## Assemble Board
 
-<img src="https://github.com/logimic/iqrfboard/blob/master/files/datasheet/layout.png"  width="360" align="right">
+<img src="https://github.com/logimic/iqrfboard/blob/master/files/datasheet/layout.png"  width="380" align="right">
 
-<img src="https://github.com/logimic/iqrfboard/blob/master/files/images/assemble1.png"  width="300" align="left">
+<img src="https://github.com/logimic/iqrfboard/blob/master/files/images/assemble1.png"  width="270" align="left">
 
-<img src="https://github.com/logimic/iqrfboard/blob/master/files/images/assemble2.png"  width="300" align="left">
+<img src="https://github.com/logimic/iqrfboard/blob/master/files/images/assemble2.png"  width="270" align="left">
 
 <br>
 <br>
