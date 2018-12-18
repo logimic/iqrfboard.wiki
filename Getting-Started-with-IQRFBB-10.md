@@ -7,6 +7,7 @@ IQRFBB-10 is a node of IQRF network. If you do not have working IQRF network aro
 * [IQRFBB-10 Data Sheet](https://github.com/logimic/iqrfboard/blob/master/files/datasheet/IQRFBB10-Datasheet.pdf)
 * [IQRFBB-10 Board Schema](https://github.com/logimic/iqrfboard/blob/master/files/datasheet/IQRFBB10-Connectors.pdf)
 * [IQRFBB-10 Hardware Drawing](https://github.com/logimic/iqrfboard/blob/master/files/datasheet/IQRFBB10_doc_sch.pdf)
+* [TR-76D Data Sheet](https://github.com/logimic/iqrfboard/blob/master/files/iqrf/TR-76D_datasheet.pdf)
 
 ## Assemble Board
 
