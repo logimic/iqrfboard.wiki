@@ -22,7 +22,7 @@
 * [Add Board to IQRF Network](https://github.com/logimic/iqrfboard/wiki/Add-Board-to-IQRF-Network)
   * [Assemble Board](https://github.com/logimic/iqrfboard/wiki/Add-Board-to-IQRF-Network#assemble-board)
   * [Connect Programmer](https://github.com/logimic/iqrfboard/wiki/Add-Board-to-IQRF-Network#connect-programmer)
-  * [Program Board](https://github.com/logimic/iqrfboard/wiki/Add-Board-to-IQRF-Network#program-board) 
+  * [Program IQRFBB-10 Transciever](https://github.com/logimic/iqrfboard/wiki/Add-Board-to-IQRF-Network#program-iqrfbb-10-transciever) 
 ---
 * [IQRFBB-10 Data Sheet](https://github.com/logimic/iqrfboard/blob/master/files/datasheet/IQRFBB10-Datasheet.pdf)
 * [IQRFBB-10 Board Schema](https://github.com/logimic/iqrfboard/blob/master/files/datasheet/IQRFBB10-Connectors.pdf)
