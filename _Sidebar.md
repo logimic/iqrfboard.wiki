@@ -25,7 +25,6 @@
   * [Configure Nodes](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network#configure-nodes)
   * [Upgrade OS in TR module](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network#upgrade-os-in-tr-module)
   * [Run Network](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network#run-network)
-
 * [IQRF Documentation](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network#iqrf-documentation)
   * [Order here](https://iqrf.org/products/ds-start-04)
   * [The content of starter kit](https://github.com/logimic/iqrfboard/blob/master/files/iqrf/README_150909.pdf)
