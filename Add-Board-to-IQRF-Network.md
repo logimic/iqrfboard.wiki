@@ -84,11 +84,13 @@ Bonding IQRF nodes is generally [described here...](https://github.com/logimic/i
 
 ## Check IQRFBB-10 Operability
 
-1. Battery power turn on/off is always done via **JP6**. When you power board on, then it is always automatically connected to the IQRF network.
+Now you have fully configured IQRFBB-10 board. You can check operability this way:
+
+1. Battery power turn on/off is always done via **JP6**. When you power board on, then it is always automatically connected to the IQRF network (if you properly did all steps above).
 2. For checking of connectivity open **IDE** and in **IQMESH Network Manager**, view **Control** click **Discovery** button. Working nodes are displayed in blue spots, previously bonded but inactive are shown as yellow spots.
 
 ![image](https://user-images.githubusercontent.com/27553492/50151376-078aee80-02c1-11e9-9924-8bd87201d565.png)
 
-3. Try to turn on **LD3 (RED diod)** on IQRFBB-10 board. Click rigt mouse button on spot indicating board (it depends on the bonding order) and select **LED Red On**. Then the **LD3 = ON** on the board.
+3. Switch to **Map View**, find IQRF-BB10 node (one of blue spheres) and try to turn on **LD3 (RED diod)** on IQRFBB-10 board. Right click mouse button on spot indicating board and select **LED Red On**. Then the **LD3 = ON** on the board.
 
 ![image](https://user-images.githubusercontent.com/27553492/50150771-3a33e780-02bf-11e9-89e6-dce0b8d8afeb.png)
