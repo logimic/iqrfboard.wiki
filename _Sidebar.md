@@ -19,12 +19,9 @@
 
 * [Add Board to IQRF Network](https://github.com/logimic/iqrfboard/wiki/Add-Board-to-IQRF-Network)
   * [Assemble Board](https://github.com/logimic/iqrfboard/wiki/Add-Board-to-IQRF-Network#assemble-board)
-
-* Documents
   * [Data Sheet](https://github.com/logimic/iqrfboard/blob/master/files/datasheet/IQRFBB10-Datasheet.pdf)
   * [Board Schema](https://github.com/logimic/iqrfboard/blob/master/files/datasheet/IQRFBB10-Connectors.pdf)
   * [Hardware Drawing](https://github.com/logimic/iqrfboard/blob/master/files/datasheet/IQRFBB10_doc_sch.pdf)
-
 
 
 ### Documents
