@@ -1,5 +1,3 @@
-![](https://github.com/logimic/iqrfboard/blob/master/files/images/iqrfboardSystem.png)
-
 IQRFBB-10 is a node of IQRF network. If you do not have working IQRF network around you, please configure one with the tutorial [How to setup IWRF network](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network)
 
 ## IQRFBB-10 Documentation
