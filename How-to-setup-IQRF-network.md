@@ -102,7 +102,7 @@ A Node is a module communication within mesh with Concentrator.
 
 ![image](https://user-images.githubusercontent.com/27553492/50110959-dfa57780-023b-11e9-981a-a1f883e7cac8.png)
 
-* Then pres **Clear All Bonds** for remove any previous bonded modules. 
+* Then pres **Clear All Bonds** for remove any previous bonded modules. Red diods of modules are blinking.
 
 * Then pres **Bond Node** and during bonding period press and hold SW1 button at one node until green red turns on. Repeat for each node. 
 
