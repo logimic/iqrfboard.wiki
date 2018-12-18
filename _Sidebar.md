@@ -4,7 +4,7 @@
 ### IQRF-BB10 Dev. Board
 
 * [Getting Started with IQRF-BB10](https://github.com/logimic/iqrfboard/wiki/Getting-Started-with-IQRFBB-10)
-  * [Assemble Board](https://github.com/logimic/iqrfboard/wiki/Add-Board-to-IQRF-Network#assemble-board)
+  * [Assemble Board](https://github.com/logimic/iqrfboard/wiki/Getting-Started-with-IQRFBB-10#assemble-board)
   * [Connect Programmer](https://github.com/logimic/iqrfboard/wiki/Add-Board-to-IQRF-Network#connect-programmer)
   * [Program IQRFBB-10 Transciever](https://github.com/logimic/iqrfboard/wiki/Add-Board-to-IQRF-Network#program-iqrfbb-10-transciever) 
   * [Bond IQRFBB-10 Transciever](https://github.com/logimic/iqrfboard/wiki/Add-Board-to-IQRF-Network#bond-iqrfbb-10-transciever)
