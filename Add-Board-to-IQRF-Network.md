@@ -66,7 +66,7 @@ Bonding IQRF nodes is generally [described here...](https://github.com/logimic/i
 
 * Then pres **Clear All Bonds** for remove any previous bonded modules. Red diods of modules are blinking, at IQRFBB-10 it is diod **LD3**.
 
-* Then pres **Bond Node** and during bonding period press and hold SW1 button at one node until green red turns on. Repeat for each node. At IQRFBB-10 the SW1 is an external contact **EQ12, GND**
+* Then pres **Bond Node** and during bonding period press and hold SW1 button at one node until green diod turns on. Repeat for each node. At IQRFBB-10 the SW1 is an external contact **EQ12, GND**, red diod is **LD3** and green diods is **LD2**.
 
 ![image](https://user-images.githubusercontent.com/27553492/50111045-1aa7ab00-023c-11e9-9cf2-87ef0281bfc2.png)
 
