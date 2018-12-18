@@ -41,5 +41,10 @@
 
 * Unplug USB cable from CK-USB-04A
 * Make wiring
-* Plug micro-USB to board to power-on. Indication LD1=ON (charging battery), LD4=ON
+* Plug micro-USB to IQRFBB-10 to power-on. Indication LD1=ON (charging battery), LD4=ON
+* Plug micro-USB to CK-USB-04A
+
+## Program Board
+
+We will setup IQRF transciever of IQRFBB-10 as a node of IQRF network.
 
