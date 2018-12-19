@@ -5,7 +5,7 @@ This is Open Source gateway piece of software for communicating (sending and rec
 * Download releases: https://github.com/logimic/iqrfboard/releases
 * Documentation: https://docs.iqrfsdk.org/iqrf-gateway-daemon/ 
 
-## IQRF Gateway Demon Interfaces
+## Demon interfaces
 
 There are many interfaces that you can use for communication (sending and receiving JSON API messages) with your software:
 
