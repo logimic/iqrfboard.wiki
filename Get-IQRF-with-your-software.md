@@ -22,7 +22,7 @@ Every channel can be used for sending/receiving JSON API messages described here
 
 WebSockets port is opened during start o Daemon. The number of port is defined in **IqrfDaemon\runcfg\iqrfgd2-WinCdc\configuration\iqrf__WebsocketMessaging.json**.  You can change it, but please do not forget to restart Daemon then.
 
-#### Test WebSocket channel
+#### Html WebSocket example
 
 * Open html page **https://github.com/logimic/iqrfboard/blob/master/tools/index-1338.html**
 * Enter message:
