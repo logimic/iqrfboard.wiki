@@ -127,4 +127,12 @@ A Node is a module communication within mesh with Concentrator.
 
 Direct Peripheral Access (DPA) protocol is a simple byte-oriented protocol used to control nodes and network. Detail description of [DPA Framework](https://www.iqrf.org/DpaTechGuide/)
 
+* DPA can be sent via IDE. Open **Terminal** and click **Set LEDR on** which prefills data into **Data to send** fields. Change only **NADR=0001** which indicates node 1 and click **Send**.
+
+![image](https://user-images.githubusercontent.com/27553492/50230461-00d9a580-03ad-11e9-9842-85226f02f424.png)
+
+* This DPA command turned on RED diod on node 1.
+
+
+
 
