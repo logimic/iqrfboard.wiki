@@ -5,7 +5,7 @@ This is Open Source gateway piece of software for communicating (sending and rec
 * Download releases: https://github.com/logimic/iqrfboard/releases
 * Documentation: https://docs.iqrfsdk.org/iqrf-gateway-daemon/ 
 
-Demon provides many software interfaces:
+Demon provides many software interface channels:
 
 * WebSockets
 * MQTT
