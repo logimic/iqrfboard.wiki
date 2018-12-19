@@ -35,3 +35,4 @@
 ### Run IQRF with your software
 
 * [IQRF Gateway Daemon](https://github.com/logimic/iqrfboard/wiki/IQRF-Gateway-Daemon)
+  * [Websockets JSON API](https://github.com/logimic/iqrfboard/wiki/IQRF-Gateway-Daemon#websockets-json-api)
