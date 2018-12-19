@@ -13,6 +13,10 @@ Demon provides many software interface channels:
 
 Every channel can be used for sending/receiving JSON API messages. Full API is described here: https://docs.iqrfsdk.org/iqrf-gateway-daemon/api.html
 
+## Run Daemon
+
+Please follow instructions at releases: https://github.com/logimic/iqrfboard/releases
+
 ### WebSockets JSON API
 
 WebSockets port is opened during start o Daemon. The number of port is defined in **IqrfDaemon\runcfg\iqrfgd2-WinCdc\configuration\iqrf__WebsocketMessaging.json**.  You can change it, but please do not forget to restart Daemon then.
