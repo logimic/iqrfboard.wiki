@@ -49,7 +49,7 @@ Download [IQRF Startup package](https://www.iqrf.org/support/download&kat=34&ids
 
 ![image](https://user-images.githubusercontent.com/27553492/50104371-20949080-022a-11e9-9835-adef5a4ccb4f.png)
 
-## Configure Concentrator
+## Configure Coordinator
 
 A Concentrator is the node connected with PC or Gateway gathering data from all nodes. 
 **! When you insert or remove TR from holder, always press SW2 button (nearer to SIM slot). It breaks power.**
