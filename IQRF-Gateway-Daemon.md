@@ -17,11 +17,11 @@ Every channel can be used for sending/receiving JSON API messages. Full API is d
 
 Please follow instructions at releases: https://github.com/logimic/iqrfboard/releases
 
-### WebSockets JSON API
+## WebSockets JSON API
 
 WebSockets port is opened during start o Daemon. The number of port is defined in **IqrfDaemon\runcfg\iqrfgd2-WinCdc\configuration\iqrf__WebsocketMessaging.json**.  You can change it, but please do not forget to restart Daemon then.
 
-#### Html WebSocket example
+### Html WebSocket example
 
 * Open html page **https://github.com/logimic/iqrfboard/blob/master/tools/index-1338.html**
 * Enter message:
@@ -60,7 +60,7 @@ WebSockets port is opened during start o Daemon. The number of port is defined i
 * Similarly for other nodes by changing **nAdr** parameter indicating the node address. 
 * Full API description can be found here: https://docs.iqrfsdk.org/iqrf-gateway-daemon/api.html
 
-#### Python 3.6 WebSocket example
+### Python 3.6 WebSocket example
 
 * Install ```pip install websockets```
 * Write simple program **GreenLedOn.py** available here **https://github.com/logimic/iqrfboard/blob/master/tools/GreenLedOn.py**
