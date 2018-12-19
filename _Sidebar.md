@@ -25,6 +25,7 @@
   * [Configure Nodes](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network#configure-nodes)
   * [Upgrade in modules](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network#upgrade-os-in-modules)
   * [Run Network](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network#run-network)
+  * [Send DPA messages](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network#send-dpa-messages)
 * [IQRF Documentation](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network#iqrf-documentation)
   * [IQRF Quick Start Guide](https://github.com/logimic/iqrfboard/blob/master/files/iqrf/Quick_Start_Guide_IQRF_181018.pdf)
   * [DS-START-04 Kit](https://github.com/logimic/iqrfboard/blob/master/files/iqrf/README_150909.pdf)
