@@ -16,7 +16,7 @@ There are many interfaces that you can use for communication (sending and receiv
 * MQTT
 * MQ interprocess
 
-* JSON API messages: https://docs.iqrfsdk.org/iqrf-gateway-daemon/api.html
+Every channel can be used for sending/receiving JSON API messages described here: https://docs.iqrfsdk.org/iqrf-gateway-daemon/api.html
 
 ### WebSockets
 
