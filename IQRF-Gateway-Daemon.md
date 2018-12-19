@@ -1,4 +1,4 @@
-IQRF network is hidden behind concentrator connected to your computer via USB, SPI, UART or other types of interface. Here we will work with USB connection for development purposes. Communication between your program and concentrator is ensured via **IQRF Gateway Daemon** software module.
+IQRF network is hidden behind coordinator connected to your computer via USB, SPI, UART or other types of interface. Communication between your program and coordinator is ensured via **IQRF Gateway Daemon** software module.
 This is Open Source gateway piece of software for communicating (sending and receiving JSON API messages) with IQRF network. This is included in many IQRF gateways and you can also download it and build for your platform. In releases of this repo we prepared build for Win developers.
 
 * Download sources: https://gitlab.iqrfsdk.org/gateway/iqrf-daemon
@@ -6,7 +6,7 @@ This is Open Source gateway piece of software for communicating (sending and rec
 * Documentation: https://docs.iqrfsdk.org/iqrf-gateway-daemon/ 
 
 ## Demon interfaces
-
+_In following we will use coordinator connected via USB port_ 
 There are many interfaces that you can use for communication (sending and receiving JSON API messages) with your software:
 
 * WebSockets
