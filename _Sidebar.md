@@ -21,7 +21,7 @@
   * [Install IDE](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network#install-ide)
   * [Install IQRF Startup Pkg.](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network#install-iqrf-startup-package)
   * [First Start](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network#first-start)
-  * [Configure Concentrator](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network#configure-concentrator)
+  * [Configure Coordinator](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network#configure-coordinator)
   * [Configure Nodes](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network#configure-nodes)
   * [Upgrade OS in TR module](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network#upgrade-os-in-tr-module)
   * [Run Network](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network#run-network)
