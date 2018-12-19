@@ -64,7 +64,7 @@ WebSockets port is opened during start o Daemon. The number of port is defined i
 #### Python 3.6 WebSocket example
 
 * Install ```pip install websockets```
-* Write simple program
+* Write simple program **GreenLedOn.py** available here **https://github.com/logimic/iqrfboard/blob/master/tools/GreenLedOn.py**
 ```py
 # WS client example
 import asyncio
@@ -97,5 +97,6 @@ async def hello():
 
 asyncio.get_event_loop().run_until_complete(hello())
 ```
+
 
 
