@@ -6,7 +6,9 @@ This is Open Source gateway piece of software for communicating (sending and rec
 * Documentation: https://docs.iqrfsdk.org/iqrf-gateway-daemon/ 
 
 ## Demon interfaces
-_In following we will use coordinator connected via USB port_ 
+
+_In following we will use coordinator connected via USB port._ 
+
 There are many interfaces that you can use for communication (sending and receiving JSON API messages) with your software:
 
 * WebSockets
