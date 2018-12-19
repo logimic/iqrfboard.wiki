@@ -132,6 +132,7 @@ Direct Peripheral Access (DPA) protocol is a simple byte-oriented protocol used 
 ![image](https://user-images.githubusercontent.com/27553492/50230461-00d9a580-03ad-11e9-9842-85226f02f424.png)
 
 * This DPA command turned on RED diod on node 1.
+* You can define any other DPA messages. 
 
 
 
