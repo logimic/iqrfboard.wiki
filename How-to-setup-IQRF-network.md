@@ -81,7 +81,7 @@ A Node is a module communication within mesh with Concentrator.
 
 * Upload all your nodes. If the system complains that uploading version is not for the connected TR module, please upgrade OS in module. See **Upgrade OS in TR module** section.
 
-## Upgrade OS in TR module
+## Upgrade OS in modules
 
 * In menu select **Tools/Change IQRF OS Wizard** and follow wizard.
 
