@@ -60,7 +60,7 @@ If we are talking about software loading, we always mean loading to IQRF transci
 5. Unplug micro USB of IQRFBB-10 board.
 6. Unplug CK-USB-04A from IQRFBB-10.
 
-## Bond IQRFBB-10 Transciever
+## Bond to Network
 
 Bonding IQRF nodes is generally [described here...](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network#run-network), bonding IQRFBB-10 board goes this way:
 
@@ -87,7 +87,7 @@ Bonding IQRF nodes is generally [described here...](https://github.com/logimic/i
 
 ![image](https://user-images.githubusercontent.com/27553492/50150771-3a33e780-02bf-11e9-89e6-dce0b8d8afeb.png)
 
-## Check IQRFBB-10 Operability
+## Check Operability
 
 Now you have fully configured IQRFBB-10 board. You can check operability this way:
 
