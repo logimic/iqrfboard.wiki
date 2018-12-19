@@ -31,3 +31,4 @@
   * [CK-USB-04A User's Guide](https://github.com/logimic/iqrfboard/blob/master/files/iqrf/User_Guide_CK-USB-04A_171109.pdf)
   * [Order here](https://iqrf.org/products/ds-start-04)
   * [DPA Framework](https://www.iqrf.org/DpaTechGuide/)
+* [IQRF Gateway Daemon](https://github.com/logimic/iqrfboard/wiki/IQRF-Gateway-Daemon)
