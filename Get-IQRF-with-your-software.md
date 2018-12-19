@@ -2,11 +2,12 @@ IQRF network is hidden behind concentrator connected to your computer via USB, S
 
 # IQRF Gateway Daemon
 
-This is Open Source gateway piece of software for communicating with IQRF network. This is included in many IQRF gateways and you can also download it and build for your platform. In releases of this repo we prepared build for Win developers.
+This is Open Source gateway piece of software for communicating (sending and receiving JSON API messages) with IQRF network. This is included in many IQRF gateways and you can also download it and build for your platform. In releases of this repo we prepared build for Win developers.
 
 * Download sources: https://gitlab.iqrfsdk.org/gateway/iqrf-daemon
 * Download releases: https://github.com/logimic/iqrfboard/releases
 * Documentation: https://docs.iqrfsdk.org/iqrf-gateway-daemon/ 
+* JSON API messages: https://docs.iqrfsdk.org/iqrf-gateway-daemon/api.html
 
 ## IQRF Gateway Demon Interfaces
 
