@@ -16,7 +16,7 @@ There are many interfaces that you can use for communication with your software:
 * MQTT
 * MQ interprocess
 
-## WebSockets
+### WebSockets
 
 WebSockets port is opened during start o Daemon. The number of port is defined in **IqrfDaemon\runcfg\iqrfgd2-WinCdc\configuration\iqrf__WebsocketMessaging.json**.  You can change it, but please do not forget to restart Daemon then.
 
@@ -55,5 +55,8 @@ WebSockets port is opened during start o Daemon. The number of port is defined i
   }
 }
 ```
+* Similarly for other nodes by changing **nAdr** parameter indicating the node address. 
+* Full API description can be found here: https://docs.iqrfsdk.org/iqrf-gateway-daemon/api.html
+
   
 
