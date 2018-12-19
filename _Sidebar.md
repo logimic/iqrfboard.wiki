@@ -7,7 +7,7 @@
   * [Assemble Board](https://github.com/logimic/iqrfboard/wiki/Getting-Started-with-IQRFBB-10#assemble-board)
   * [Connect Programmer](https://github.com/logimic/iqrfboard/wiki/Getting-Started-with-IQRFBB-10#connect-programmer)
   * [Load Software](https://github.com/logimic/iqrfboard/wiki/Getting-Started-with-IQRFBB-10#load-software) 
-  * [Bond IQRFBB-10](https://github.com/logimic/iqrfboard/wiki/Getting-Started-with-IQRFBB-10#bond-iqrfbb-10-transciever)
+  * [Bond to Network](https://github.com/logimic/iqrfboard/wiki/Getting-Started-with-IQRFBB-10#bond-to-network)
   * [Check IQRFBB-10](https://github.com/logimic/iqrfboard/wiki/Getting-Started-with-IQRFBB-10#check-iqrfbb-10-operability)
 * [IQRFBB-10 Documentation](https://github.com/logimic/iqrfboard/wiki/Getting-Started-with-IQRFBB-10#iqrfbb-10-documentation)
   * [IQRFBB-10 Data Sheet](https://github.com/logimic/iqrfboard/blob/master/files/datasheet/IQRFBB10-Datasheet.pdf)
