@@ -4,14 +4,8 @@
 
 IQRFBB-10 board is a node of IQRF network. In this tutorial we will demonstrate how to connect board into IQRF network and make any sensor or actuator from it.
 
-1. Firs check IQRF network around you. If you do not have any, let's start with
+1. Firs check IQRF network around you. If you do not have any, let's start with [How to setup IQRF network](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network).
 
-[How to setup IQRF network](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network).
+2. Then prepare IQRFBB-10 board and connect to IQRF network with [Getting Started Tutorial](https://github.com/logimic/iqrfboard/wiki/Getting-Started-with-IQRFBB-10)
 
-2. Then prepare IQRFBB-10 board and connect to IQRF network with 
-
-[Getting Started Tutorial](https://github.com/logimic/iqrfboard/wiki/Getting-Started-with-IQRFBB-10)
-
-3. Then turn the IQRFBB-10 board into any wireless sensor or actuator 
-
-[with many examples](https://github.com/logimic/iqrfboard/tree/master/examples)
+3. Then turn the IQRFBB-10 board into any wireless sensor or actuator [with many examples](https://github.com/logimic/iqrfboard/tree/master/examples)
