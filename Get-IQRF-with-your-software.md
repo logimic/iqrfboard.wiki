@@ -61,6 +61,6 @@ WebSockets port is opened during start o Daemon. The number of port is defined i
 
 #### Python 3.6 WebSocket example
 
-Install ``pip install websockets``
+Install ```pip install websockets```
 
 
