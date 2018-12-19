@@ -49,9 +49,9 @@ IQRFBB-10 is a node of IQRF network. If you do not have working IQRF network aro
 3. Plug micro-USB to IQRFBB-10 to power-on. Indication LD1=ON (charging battery), LD4=ON
 4. Plug micro-USB to CK-USB-04A
 
-## Program IQRFBB-10 Transciever
+## Load Software
 
-We will setup IQRF transciever TR-76D of IQRFBB-10 as a node of IQRF network.
+If we are talking about software loading, we always mean loading to IQRF transciever TR-76D mounted on IQRFBB-10. Now we will configure board (transciever) as a node of IQRF network.
 
 1. Make sure you made a proper wiring and both USB power sources (programmer + board) are on.
 2. Now you can upload node configuration as described in [preparation of your IQRF network chapter](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network#configure-nodes). **Do not put any IQRF module into CK-USB-04A programmer SIM!**
