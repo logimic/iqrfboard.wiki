@@ -11,7 +11,7 @@
   * [Check IQRFBB-10](https://github.com/logimic/iqrfboard/wiki/Getting-Started-with-IQRFBB-10#check-iqrfbb-10-operability)
 * [IQRFBB-10 Documentation](https://github.com/logimic/iqrfboard/wiki/Getting-Started-with-IQRFBB-10#iqrfbb-10-documentation)
   * [IQRFBB-10 Data Sheet](https://github.com/logimic/iqrfboard/blob/master/files/datasheet/IQRFBB10-Datasheet.pdf)
-  * [IQRFBB-10 Board Schema](https://github.com/logimic/iqrfboard/blob/master/files/datasheet/IQRFBB10-Connectors.pdf)
+  * [IQRFBB-10 Schema](https://github.com/logimic/iqrfboard/blob/master/files/datasheet/IQRFBB10-Connectors.pdf)
   * [IQRFBB-10 Drawing](https://github.com/logimic/iqrfboard/blob/master/files/datasheet/IQRFBB10_doc_sch.pdf)
   * [TR-76D Data Sheet](https://github.com/logimic/iqrfboard/blob/master/files/iqrf/TR-76D_datasheet.pdf)
 
