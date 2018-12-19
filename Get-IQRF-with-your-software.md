@@ -7,3 +7,37 @@ This is Open Source gateway piece of software for communicating with IQRF networ
 * Download sources: https://gitlab.iqrfsdk.org/gateway/iqrf-daemon
 * Download releases: https://github.com/logimic/iqrfboard/releases
 * Documentation: https://docs.iqrfsdk.org/iqrf-gateway-daemon/ 
+
+## IQRF Gateway Demon Interfaces
+
+There are many interfaces that you can use for communication with your software:
+
+* WebSockets
+* MQTT
+* MQ interprocess
+
+## WebSockets
+
+WebSockets port is opened during start o Daemon. The number of port is defined in **IqrfDaemon\runcfg\iqrfgd2-WinCdc\configuration\iqrf__WebsocketMessaging.json**.  You can change it, please do not forget to restart Daemon.
+
+**Test:**
+* Open html page **https://github.com/logimic/iqrfboard/blob/master/tools/index-1338.html**
+* Enter message:
+```json
+{
+  "mType": "iqrfEmbedLedg_Set",
+  "data": {
+    "msgId": "testEmbedLedr",
+    "req": {
+      "nAdr": 0,
+      "param": {
+        "onOff": true
+      }
+    },
+    "returnVerbose": true
+  }
+}
+```
+* Press **Send** in html page and see that this turned on the LED diod on concentrator module.
+  
+
