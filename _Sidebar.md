@@ -32,3 +32,4 @@
   * [Order here](https://iqrf.org/products/ds-start-04)
   * [DPA Framework](https://www.iqrf.org/DpaTechGuide/)
 * [Get IQRF with your software](https://github.com/logimic/iqrfboard/wiki/Get-IQRF-with-your-software)
+  * [IQRF Gateway Daemon](https://github.com/logimic/iqrfboard/wiki/Get-IQRF-with-your-software#iqrf-gateway-daemon)
