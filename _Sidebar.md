@@ -36,4 +36,4 @@
 
 ### Run IQRF with your software
 
-* [Get IQRF with your software](https://github.com/logimic/iqrfboard/wiki/Get-IQRF-with-your-software)
+* [IQRF Gateway Daemon](https://github.com/logimic/iqrfboard/wiki/IQRF-Gateway-Daemon)
