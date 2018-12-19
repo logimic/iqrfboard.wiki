@@ -20,7 +20,7 @@ There are many interfaces that you can use for communication with your software:
 
 WebSockets port is opened during start o Daemon. The number of port is defined in **IqrfDaemon\runcfg\iqrfgd2-WinCdc\configuration\iqrf__WebsocketMessaging.json**.  You can change it, but please do not forget to restart Daemon then.
 
-**Test:**
+**Test WebSocket channel:**
 * Open html page **https://github.com/logimic/iqrfboard/blob/master/tools/index-1338.html**
 * Enter message:
 ```json
@@ -39,5 +39,21 @@ WebSockets port is opened during start o Daemon. The number of port is defined i
 }
 ```
 * Press **Send** in html page and see that this turned on the LED diod on concentrator module.
+* Similar way you can turn LED off:
+ ```json
+{
+  "mType": "iqrfEmbedLedg_Set",
+  "data": {
+    "msgId": "testEmbedLedr",
+    "req": {
+      "nAdr": 0,
+      "param": {
+        "onOff": false
+      }
+    },
+    "returnVerbose": true
+  }
+}
+```
   
 
