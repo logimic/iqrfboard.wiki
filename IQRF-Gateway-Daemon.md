@@ -5,13 +5,13 @@ This is Open Source gateway piece of software for communicating (sending and rec
 * Download releases: https://github.com/logimic/iqrfboard/releases
 * Documentation: https://docs.iqrfsdk.org/iqrf-gateway-daemon/ 
 
-Demon provides many interfaces that you can use for communication (sending and receiving JSON API messages) with your software:
+Demon provides many software interfaces:
 
 * WebSockets
 * MQTT
 * MQ interprocess
 
-Every channel can be used for sending/receiving JSON API messages described here: https://docs.iqrfsdk.org/iqrf-gateway-daemon/api.html
+Every channel can be used for sending/receiving JSON API messages. Full API is described here: https://docs.iqrfsdk.org/iqrf-gateway-daemon/api.html
 
 ### WebSockets JSON API
 
