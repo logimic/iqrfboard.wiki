@@ -23,7 +23,7 @@
   * [First Start](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network#first-start)
   * [Configure Coordinator](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network#configure-coordinator)
   * [Configure Nodes](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network#configure-nodes)
-  * [Upgrade OS in TR module](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network#upgrade-os-in-tr-module)
+  * [Upgrade in modules](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network#upgrade-os-in-modules)
   * [Run Network](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network#run-network)
 * [IQRF Documentation](https://github.com/logimic/iqrfboard/wiki/How-to-setup-IQRF-network#iqrf-documentation)
   * [IQRF Quick Start Guide](https://github.com/logimic/iqrfboard/blob/master/files/iqrf/Quick_Start_Guide_IQRF_181018.pdf)
