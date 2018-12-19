@@ -97,6 +97,7 @@ async def hello():
 
 asyncio.get_event_loop().run_until_complete(hello())
 ```
+* Run it ``$ py ./GreenLedOn.py``
 
 
 
