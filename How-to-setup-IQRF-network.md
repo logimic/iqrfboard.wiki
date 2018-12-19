@@ -123,6 +123,8 @@ A Node is a module communication within mesh with Concentrator.
 
 * Now you can see that the **RED LED** of node 1 is on. In similar way you can turn-off or play with LEDs.
 
+## Send DPA messages
 
+Direct Peripheral Access (DPA) protocol is a simple byte-oriented protocol used to control nodes and network. Detail description of [DPA Framework](https://www.iqrf.org/DpaTechGuide/)
 
 
